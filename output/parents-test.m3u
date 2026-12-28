@@ -2,16 +2,14 @@
 #EXTINF:-1 group-title="央视",CCTV-1 综合
 http://69.30.245.50/live/cctv1.m3u8
 #EXTINF:-1 group-title="央视",CCTV-4 中文国际
+http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8
+#EXTINF:-1 group-title="央视",CCTV-4 中文国际 · 备用1
 http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 group-title="央视",CCTV-5+ 体育赛事
-http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视",CCTV-5+ 体育赛事 · 备用1
 https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
 #EXTINF:-1 group-title="央视",CCTV-6 电影
-https://piccpndks.v.kcdnvip.com/audio/cctv6_2/index.m3u8
-#EXTINF:-1 group-title="央视",CCTV-6 电影 · 备用1
 https://live.eac-news.com/CCTV/streams/cctv6.m3u8
-#EXTINF:-1 group-title="央视",CCTV-6 电影 · 备用2
+#EXTINF:-1 group-title="央视",CCTV-6 电影 · 备用1
 http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 group-title="央视",CCTV-8 电视剧
 http://192.151.150.154/live/cctv8k.m3u8
@@ -28,10 +26,6 @@ http://74.91.26.218:82/live/cctv17hd.m3u8
 #EXTINF:-1 group-title="主流卫视",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 group-title="主流卫视",浙江卫视
-http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798427146-0dd60ab7b10b6c3dda2f4a6f303e614c-0-68cab19fc4680b850b37ae7b122fdecc
+http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 group-title="主流卫视",江苏卫视
 http://8.138.7.223/tv/jsws4k.php
-#EXTINF:-1 group-title="主流卫视",东方卫视
-http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-#EXTINF:-1 group-title="主流卫视",东方卫视 · 备用1
-http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
